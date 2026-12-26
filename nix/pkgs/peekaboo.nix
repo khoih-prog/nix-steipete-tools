@@ -3,14 +3,14 @@
 let
   sources = {
     "aarch64-darwin" = {
-      url = "https://github.com/openclaw/Peekaboo/releases/download/v4.9.12/peekaboo-macos-arm64.tar.gz";
-      hash = "sha256-k1dX0ZvGd3VaqusVpPqmejzuPOLenErtf/wYhrkj9p8=";
+      url = "https://github.com/openclaw/Peekaboo/releases/download/v4.11.1/peekaboo-macos-arm64.tar.gz";
+      hash = "sha256-n4W+jsISn2ybt9HyzVTzAjxLdIlzHqAFG9OXYmP/f+Q=";
     };
   };
 in
 stdenv.mkDerivation {
   pname = "peekaboo";
-  version = "4.9.12";
+  version = "4.11.1";
 
   src = fetchurl sources.${stdenv.hostPlatform.system};
 
